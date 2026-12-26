@@ -2,8 +2,8 @@
 
 Updatable OISD json, srs and txt files for use with sing-box. [OISD source](https://github.com/sjhgvr/oisd)
 
-**Последнее обновление:** 2026-12-25 10:09:53 UTC  
-**Количество доменов:** 17778
+**Последнее обновление:** 2026-12-26 09:40:54 UTC  
+**Количество доменов:** 17822
 
 ### Файлы
 
